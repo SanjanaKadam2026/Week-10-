@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.next/
+coverage/
+.DS_Store
+
+# AI editor and generated assistant files
+.agents/
+.claude/
+.windsurf/
+# Firebase Functions dependencies
+functions/node_modules/
+# Vercel local settings
+.vercel/
+# Generated Prisma client
+src/generated/prisma/
+
+**/src/generated/prisma/
